@@ -1,0 +1,1464 @@
+
+
+
+    <!DOCTYPE html>
+<html lang="zh">
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="utf-8">
+    <!-- MathJax 由 postFetch 动态加载，不在 head 中预加载 -->
+
+    <title>Novus·Wiki | 个人知识库</title>
+    
+    
+        <meta name="keywords" content="AI工程师,大模型应用,数据架构,Agent,AI知识库,风控架构,Novus,Wiki,Quinoa,quanoc">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="description" content="Quinoa主题驱动的个人知识库，记录技术学习与思考...">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Novus·Wiki | 个人知识库">
+<meta property="og:url" content="https://waisec.cn/index.html">
+<meta property="og:site_name" content="Novus·Wiki | 个人知识库">
+<meta property="og:description" content="Quinoa主题驱动的个人知识库，记录技术学习与思考...">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-04-04T09:27:11.337Z">
+<meta property="article:modified_time" content="2026-04-04T09:27:11.337Z">
+<meta property="article:author" content="Novus">
+<meta property="article:tag" content="AI工程师,大模型应用,数据架构,Agent,AI知识库,风控架构,Novus,Wiki,Quinoa,quanoc">
+<meta name="twitter:card" content="summary">
+    
+
+    
+        <link rel="alternate" href="/atom.xml" title="Novus·Wiki | 个人知识库" type="application/atom+xml">
+    
+
+    
+        <link rel="icon" href="/logo.png">
+    
+
+    
+<link rel="stylesheet" href="/libs/font-awesome/css/font-awesome.min.css">
+
+    
+<link rel="stylesheet" href="/libs/open-sans/styles.css">
+
+    
+<link rel="stylesheet" href="/libs/source-code-pro/styles.css">
+
+
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<script src="/libs/jquery/2.1.3/jquery.min.js"></script>
+
+    
+<script src="/libs/jquery/plugins/cookie/1.4.1/jquery.cookie.js"></script>
+
+    
+    <!-- lightgallery CSS 由 main.js 动态加载 -->
+    
+    
+    
+        <script>
+var _hmt = _hmt || [];
+(function() {
+    if (window.location.hostname === "localhost") {
+        return;
+    }
+    var hm = document.createElement("script");
+    hm.src = "//hm.baidu.com/hm.js?64e5881597ef854ccda837e33ccaa0eb";
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+    
+
+
+    
+        <!-- 新版不蒜子统计 - busuanzi.cc -->
+        <script src="//cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js" defer></script>
+    
+    
+    <!-- Schema.org 结构化数据 - WebSite -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Novus·Wiki | 个人知识库",
+        "url": "https://waisec.cn",
+        "description": "Quinoa主题驱动的个人知识库，记录技术学习与思考...",
+        "author": {
+            "@type": "Person",
+            "name": "Novus"
+        }
+    }
+    </script>
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+<body>
+    <div id="container">
+        <header id="header">
+    <div id="header-main" class="header-inner">
+        <div class="outer">
+            <a href="/" id="logo" onclick="onclickRoute(event, '/')">
+                <i class="logo"></i>
+                <span class="site-title">Novus`s Wiki</span>
+            </a>
+            <nav id="main-nav">
+                
+                    <a class="main-nav-link" href="/" onclick="onclickRoute(event, '/')">首页</a>
+                
+                    <a class="main-nav-link" href="/archives" onclick="onclickRoute(event, '/archives')">归档</a>
+                
+                    <a class="main-nav-link" href="/categories" onclick="onclickRoute(event, '/categories')">分类</a>
+                
+                    <a class="main-nav-link" href="/tags" onclick="onclickRoute(event, '/tags')">标签</a>
+                
+                    <a class="main-nav-link" href="/about" onclick="onclickRoute(event, '/about')">关于</a>
+                
+            </nav>
+            
+            <div id="search-form-wrap">
+
+    <form class="search-form">
+        <input type="text" class="ins-search-input search-form-input" placeholder="Search">
+        <button type="submit" class="search-form-submit"></button>
+    </form>
+    <div class="ins-search">
+    <div class="ins-search-mask"></div>
+    <div class="ins-search-container">
+        <div class="ins-input-wrapper">
+            <input type="text" class="ins-search-input" placeholder="Type something...">
+            <span class="ins-close ins-selectable"><i class="fa fa-times-circle"></i></span>
+        </div>
+        <div class="ins-section-wrapper">
+            <div class="ins-section-container"></div>
+        </div>
+    </div>
+</div>
+<script>
+(function (window) {
+    var INSIGHT_CONFIG = {
+        TRANSLATION: {
+            POSTS: 'Posts',
+            PAGES: 'Pages',
+            CATEGORIES: 'Categories',
+            TAGS: 'Tags',
+            UNTITLED: '(Untitled)',
+        },
+        ROOT_URL: '/',
+        CONTENT_URL: '/content.json',
+    };
+    window.INSIGHT_CONFIG = INSIGHT_CONFIG;
+})(window);
+</script>
+<script>
+// 懒加载 insight.js，点击搜索时才加载
+(function() {
+    var insightLoaded = false;
+    var insightLoading = false;
+    
+    function loadInsightJS(callback) {
+        if (insightLoaded) {
+            if (callback) callback();
+            return;
+        }
+        if (insightLoading) return;
+        insightLoading = true;
+        
+        var script = document.createElement('script');
+        script.src = '/js/insight.js';
+        script.async = true;
+        script.onload = function() {
+            insightLoaded = true;
+            insightLoading = false;
+            console.log('[insight] JS loaded');
+            if (callback) callback();
+        };
+        script.onerror = function() {
+            insightLoading = false;
+            console.error('[insight] Failed to load JS');
+        };
+        document.head.appendChild(script);
+    }
+    
+    // 加载数据（在 insight.js 加载后调用）
+    function loadSearchData() {
+        if (window.INSIGHT_LOAD_DATA) {
+            window.INSIGHT_LOAD_DATA();
+        } else {
+            // 如果函数还没准备好，稍后再试
+            setTimeout(loadSearchData, 100);
+        }
+    }
+    
+    // 点击搜索输入框时加载 JS 和数据
+    document.addEventListener('click', function(e) {
+        if (e.target.classList.contains('ins-search-input') || 
+            e.target.classList.contains('search-form-input')) {
+            loadInsightJS(loadSearchData);
+        }
+    });
+    
+    // 聚焦搜索输入框时加载 JS 和数据
+    document.addEventListener('focusin', function(e) {
+        if (e.target.classList.contains('ins-search-input') || 
+            e.target.classList.contains('search-form-input')) {
+            loadInsightJS(loadSearchData);
+        }
+    });
+    
+    // 如果 URL 包含 #ins-search，自动加载
+    if (location.hash === '#ins-search') {
+        loadInsightJS(loadSearchData);
+    }
+})();
+</script>
+
+</div>
+            <div id="color-toggle-btn">
+                <i class="fa fa-adjust fa-lg"></i>
+            </div>
+        </div>
+    </div>
+    <div id="main-nav-mobile" class="header-sub header-inner">
+        <table class="menu outer">
+            <tr>
+                
+                    <td>
+                        <a class="main-nav-link" href="/" onclick="onclickRoute(event, '/')">首页</a>
+                    </td>
+                
+                    <td>
+                        <a class="main-nav-link" href="/archives" onclick="onclickRoute(event, '/archives')">归档</a>
+                    </td>
+                
+                    <td>
+                        <a class="main-nav-link" href="/categories" onclick="onclickRoute(event, '/categories')">分类</a>
+                    </td>
+                
+                    <td>
+                        <a class="main-nav-link" href="/tags" onclick="onclickRoute(event, '/tags')">标签</a>
+                    </td>
+                
+                    <td>
+                        <a class="main-nav-link" href="/about" onclick="onclickRoute(event, '/about')">关于</a>
+                    </td>
+                
+                <td>
+                    
+    <div class="search-form">
+        <input type="text" class="ins-search-input search-form-input" placeholder="Search">
+    </div>
+
+                </td>
+            </tr>
+        </table>
+    </div>
+</header>
+<script>
+// 十六进制转 RGB
+function hexToRgb(hex) {
+  if (!hex) return null;
+  hex = hex.replace('#', '');
+  let r = parseInt(hex.slice(0, 2), 16);
+  let g = parseInt(hex.slice(2, 4), 16);
+  let b = parseInt(hex.slice(4, 6), 16);
+  return { r, g, b };
+}
+
+// 调整颜色
+function adjustColor(color, adjustment) {
+    if (!color) return null;
+  let { r, g, b } = hexToRgb(color);
+  r = Math.min(255, Math.max(0, r + adjustment)); // 确保不超过范围
+  g = Math.min(255, Math.max(0, g + adjustment));
+  b = Math.min(255, Math.max(0, b + adjustment));
+  return `rgb(${r}, ${g}, ${b})`;
+}
+
+// RGB 转十六进制
+function rgbToHex(r, g, b) {
+  return `#${(1 << 24 | r << 16 | g << 8 | b).toString(16).slice(1).toUpperCase()}`;
+}
+
+const BackColors = ['#FFFFFF', '#F0FFF0', '#FFFFF0']; // Define background colors
+let ColorIndex = 0;
+function changeBackgroundColor(newColor) {
+    $('.outer, .widget-wrap h3, body, .article-inner, .article-inner .article-meta').css('background-color', newColor);
+    $('.article-entry blockquote').css('background-color', adjustColor(newColor, -10)).css('border-left','4px solid #c8c8c8');
+    $('.toc-article').css('background-color', adjustColor(newColor, -5));
+    $('.timeline-row .content').css('background-color', adjustColor(newColor, -2));
+}
+
+$(document).ready(function() {
+    changeBackgroundColor(BackColors[ColorIndex]);
+    $('#color-toggle-btn').click(function() {
+        ColorIndex = (ColorIndex + 1) % BackColors.length;
+        const newColor = BackColors[ColorIndex];
+        changeBackgroundColor(newColor);
+        localStorage.setItem("ColorIndex", ColorIndex);
+    });
+});
+</script>
+        <div class="outer" id="main-wrap">
+            
+            
+                <aside id="sidebar">
+   
+        
+    <div class="widget-wrap" id="categories">
+        <h3 class="widget-title">
+            <span>categories</span>
+            &nbsp;
+            <a id="allExpand" href="#">
+                <i class="fa fa-angle-double-down fa-2x"></i>
+            </a>
+        </h3>
+        
+        
+        
+         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            00.基础入门
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb891008wsqpeaojf8pfa">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            原理探究
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/d96466b3/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb891008wsqpeaojf8pfa-cmo1qb84t000esqpe9e6be6en" onclick="onclickRoute(event, '/wiki/d96466b3/', 1)">Transformer解码策略</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            大模型学习
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8ac00dysqped5mv85ze">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            Agent
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/65152c9b/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8ac00dysqped5mv85ze-cmo1qb866003psqpe9lmh6msq" onclick="onclickRoute(event, '/wiki/65152c9b/', 1)">4.Agent架构解析</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a600c4sqpegixv1ci4">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            Engineering
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/4966d004/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a600c4sqpegixv1ci4-cmo1qb867003usqpe4qrv4mvq" onclick="onclickRoute(event, '/wiki/4966d004/', 1)">3.PromptEngineering</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/2158b3e9/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a600c4sqpegixv1ci4-cmo1qb866003rsqpecxo49gqu" onclick="onclickRoute(event, '/wiki/2158b3e9/', 1)">Prompt Engineering</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a600c6sqpe43rp689z">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            FunctionCall
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/3679720f/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a600c6sqpe43rp689z-cmo1qb869003zsqpe6z9uhzt7" onclick="onclickRoute(event, '/wiki/3679720f/', 1)">FunctionCall介绍</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8ad00e4sqpedrjobpjn">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            MCP
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/a13c232d/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8ad00e4sqpedrjobpjn-cmo1qb868003wsqpe5vid4qan" onclick="onclickRoute(event, '/wiki/a13c232d/', 1)">5.MCP详解</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a700cisqpe7x7r3jnp">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            RAG
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/e4f9a7ea/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a700cisqpe7x7r3jnp-cmo1qb86h004gsqpe5vj11dhq" onclick="onclickRoute(event, '/wiki/e4f9a7ea/', 1)">1.Agent - RAG介绍</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/852a555d/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a700cisqpe7x7r3jnp-cmo1qb86i004lsqpedjrg7tvw" onclick="onclickRoute(event, '/wiki/852a555d/', 1)">6.RAG技术指南</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a800cosqpe7mok25lc">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            Skills
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/abb5e410/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a800cosqpe7mok25lc-cmo1qb86h004jsqpe70eagc2i" onclick="onclickRoute(event, '/wiki/abb5e410/', 1)">1.Agent - Skills介绍</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/84fcddf1/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a800cosqpe7mok25lc-cmo1qb86c0046sqpe2yon98tj" onclick="onclickRoute(event, '/wiki/84fcddf1/', 1)">2.Claude Code Skill 完整指南</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/3312552/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a800cosqpe7mok25lc-cmo1qb86g004esqpe5yvj4c0a" onclick="onclickRoute(event, '/wiki/3312552/', 1)">3.Skill案例 - tech-solution</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a700cfsqpegxp139cn">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            Tools
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/7b9d2a15/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a700cfsqpegxp139cn-cmo1qb86f004bsqpeb2kde0ha" onclick="onclickRoute(event, '/wiki/7b9d2a15/', 1)">1.Agent - Tools介绍</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a900d1sqpe528kcxrt">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            历史资料
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/5c8ca5ff/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a900d1sqpe528kcxrt-cmo1qb86l004tsqpegh7169v1" onclick="onclickRoute(event, '/wiki/5c8ca5ff/', 1)">0.大模型技术发展和应用</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/35532790/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a900d1sqpe528kcxrt-cmo1qb86j004osqpebmnvavaq" onclick="onclickRoute(event, '/wiki/35532790/', 1)">1.大模型学习过程</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/8eb54796/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb8a900d1sqpe528kcxrt-cmo1qb86o0052sqpecjsgbrf0" onclick="onclickRoute(event, '/wiki/8eb54796/', 1)">2.大模型最新进展</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/6f28dc85/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb89a0099sqpe2qde43v7-cmo1qb84w000lsqpedva2eloo" onclick="onclickRoute(event, '/wiki/6f28dc85/', 1)">大模型基本概念</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb890008usqpe3qeoce5u">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            指导思想
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/ec1dd773/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb890008usqpe3qeoce5u-cmo1qb84u000jsqpecev052v8" onclick="onclickRoute(event, '/wiki/ec1dd773/', 1)">AI时代我们应该如何转向</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/bb74fac1/" data-id="_root-cmo1qb88w008psqpeb3nl0f1f-cmo1qb890008usqpe3qeoce5u-cmo1qb84x000osqpe32vsbf0f" onclick="onclickRoute(event, '/wiki/bb74fac1/', 1)">稀缺-AI时代护城河</a>
+                        </li>  </ul> 
+                    </li> 
+                     </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            01.Agent原理
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            01_Agent认识
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz-cmo1qb8aa00d6sqpehqw988ds">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            01_AgentBuilder
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/a5ce6135-agent-builder/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz-cmo1qb8aa00d6sqpehqw988ds-cmo1qb86m004xsqpeeggw9sv7" onclick="onclickRoute(event, '/wiki/a5ce6135-agent-builder/', 1)">1.AgentBuilder技术方案</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz-cmo1qb8ab00dlsqpegltfe6wy">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            03_开源Agent解读
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/dfd22406/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz-cmo1qb8ab00dlsqpegltfe6wy-cmo1qb86v005fsqpe4hhkfe8h" onclick="onclickRoute(event, '/wiki/dfd22406/', 1)">1. 开源Agent解读_AI Coding方向</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/fe2f296e-openclaw-agent/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz-cmo1qb8ab00dlsqpegltfe6wy-cmo1qb86s005csqpeeb0d8nuf" onclick="onclickRoute(event, '/wiki/fe2f296e-openclaw-agent/', 1)">2.OpenClaw-AI时代的自主Agent革命</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/bbba35e0-agent-framework/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz-cmo1qb85e001wsqpe4zppgh32" onclick="onclickRoute(event, '/wiki/bbba35e0-agent-framework/', 1)">1.2026年Agent顶级框架解读</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/f2bec466/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89g009msqpebmmh3gzz-cmo1qb85c001ssqped42ke2l7" onclick="onclickRoute(event, '/wiki/f2bec466/', 1)">2.当前 Agent形态分类</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb8a000azsqped9tyc0wg">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            02.Agent上下文构建
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/8418cad2/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb8a000azsqped9tyc0wg-cmo1qb85q002osqpeapb698g7" onclick="onclickRoute(event, '/wiki/8418cad2/', 1)">1.Agent上下文构建</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            03_Agent架构
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/69ae6d05/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5-cmo1qb85j0024sqpeegnr660d" onclick="onclickRoute(event, '/wiki/69ae6d05/', 1)">1.Agent分类与主流产品框架</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/4b22bb79/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5-cmo1qb85d001usqpe8odt7o1p" onclick="onclickRoute(event, '/wiki/4b22bb79/', 1)">2. Agent架构详解</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/46b71ca3/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5-cmo1qb85r002tsqpehx6i2z81" onclick="onclickRoute(event, '/wiki/46b71ca3/', 1)">3. Agent构建方法详解</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/ab3e4120/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5-cmo1qb85g001zsqpeaif6hjgl" onclick="onclickRoute(event, '/wiki/ab3e4120/', 1)">4. Agent应用价值探索</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/145be1bf/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5-cmo1qb85o002jsqpe9x0m4w6a" onclick="onclickRoute(event, '/wiki/145be1bf/', 1)">5. 企业AI智能体构建指南</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/openclaw-multi-agent-channel/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5-cmo1qb85h0021sqpe7o3bd9ag" onclick="onclickRoute(event, '/wiki/openclaw-multi-agent-channel/', 1)">6.OpenClaw多Agent协作解读</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/openclaw-agent-collaboration/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89i009qsqpe95vmfnn5-cmo1qb85k0026sqpe7qco62o5" onclick="onclickRoute(event, '/wiki/openclaw-agent-collaboration/', 1)">OpenClaw Agent 协作全景解析</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89n00a2sqpec8h232fs">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            04_Agent应用方向
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/15b1450/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89n00a2sqpec8h232fs-cmo1qb85l0029sqpe4olj83dl" onclick="onclickRoute(event, '/wiki/15b1450/', 1)">1. Agent在研发中的应用实践</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/38dae24a/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89n00a2sqpec8h232fs-cmo1qb85n002esqpefsw1g9ot" onclick="onclickRoute(event, '/wiki/38dae24a/', 1)">2. Agent在安全领域中的应用</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/f643611f/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89n00a2sqpec8h232fs-cmo1qb85m002bsqpefw3qbaaj" onclick="onclickRoute(event, '/wiki/f643611f/', 1)">Agent构建实践_对话</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/ce5c55a6/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89n00a2sqpec8h232fs-cmo1qb85p002lsqpe7a1lau68" onclick="onclickRoute(event, '/wiki/ce5c55a6/', 1)">Agent构建实践_金融</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89w00apsqpeep3l5jvh">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            05_经验总结.md
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89w00apsqpeep3l5jvh-cmo1qb8al00frsqpeah2c2yj2">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            Agent评价
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/1cced9d8/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89w00apsqpeep3l5jvh-cmo1qb8al00frsqpeah2c2yj2-cmo1qb86r005asqpe1crl34zx" onclick="onclickRoute(event, '/wiki/1cced9d8/', 1)">AI Agent评价体系</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/50fdba4b/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb89w00apsqpeep3l5jvh-cmo1qb85o002gsqpe5l8nby5f" onclick="onclickRoute(event, '/wiki/50fdba4b/', 1)">从AICoding看Agent核心组件</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/50fdba4b/" data-id="_root-cmo1qb88v008osqpe2bwd50bg-cmo1qb84i0001sqpe448adg8g" onclick="onclickRoute(event, '/wiki/50fdba4b/', 1)">Agent构建概述</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            02.Agent应用
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            01.软件工程
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ag00ewsqpe6mx7ency">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            1AI研发体系介绍
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/e6d9868e/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ag00ewsqpe6mx7ency-cmo1qb85w0033sqpe1c4f5hgr" onclick="onclickRoute(event, '/wiki/e6d9868e/', 1)">1.AI时代研发体系的演进</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/165f7539/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ag00ewsqpe6mx7ency-cmo1qb85u0030sqpe09d33wz3" onclick="onclickRoute(event, '/wiki/165f7539/', 1)">2.研发体系核心问题和解法</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/49a7d046/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ag00ewsqpe6mx7ency-cmo1qb861003asqpectqrdy8a" onclick="onclickRoute(event, '/wiki/49a7d046/', 1)">3.运营商项目分类介绍</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ai00fbsqpef1qc5o23">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            2AI研发体系落地
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/f1278867/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ai00fbsqpef1qc5o23-cmo1qb85z0035sqpeba83hpvx" onclick="onclickRoute(event, '/wiki/f1278867/', 1)">1.从0_1建设实施方案</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/347aab98/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ai00fbsqpef1qc5o23-cmo1qb85t002ysqpeag1u6umh" onclick="onclickRoute(event, '/wiki/347aab98/', 1)">2.建设方案案例</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/20d9a902/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ai00fbsqpef1qc5o23-cmo1qb8600038sqpe8rlu0vbz" onclick="onclickRoute(event, '/wiki/20d9a902/', 1)">3_1.资料_项目分析及发展规划</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/fb6c6ff3/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ai00fbsqpef1qc5o23-cmo1qb863003fsqpehnmqdbrj" onclick="onclickRoute(event, '/wiki/fb6c6ff3/', 1)">4.AgentTeam赋能研发流程</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ah00f5sqpe04qldu1o">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            3AI研发体系智能化
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/28fda9af/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ah00f5sqpe04qldu1o-cmo1qb86d0049sqpeeigo552j" onclick="onclickRoute(event, '/wiki/28fda9af/', 1)">0_1.研发平台与Agent集成</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/d60dda05/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ah00f5sqpe04qldu1o-cmo1qb86a0044sqpeccef6s9j" onclick="onclickRoute(event, '/wiki/d60dda05/', 1)">0_2.AI提效落地整体设计</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/88abad46/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ah00f5sqpe04qldu1o-cmo1qb863003isqpe23h3cc8q" onclick="onclickRoute(event, '/wiki/88abad46/', 1)">0_3.多Agent研发体系构建(探索)</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/a7b1fb54/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ah00f5sqpe04qldu1o-cmo1qb86a0041sqpec6cx31p1" onclick="onclickRoute(event, '/wiki/a7b1fb54/', 1)">0_4.AgentTeam 研发团队技术方案</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/41472e29/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ah00f5sqpe04qldu1o-cmo1qb864003ksqpe8w23ct9s" onclick="onclickRoute(event, '/wiki/41472e29/', 1)">3.编码实现阶段</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ag00etsqpee2ca14k5">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            4产品与项目管理
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/b2229f29/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8ag00etsqpee2ca14k5-cmo1qb862003dsqpe90kw1mui" onclick="onclickRoute(event, '/wiki/b2229f29/', 1)">2.懂产品—产品经理技能</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8aj00ffsqpe4uvwgf0y">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            软件工程闲谈
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/4ac2ce62/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb8aj00ffsqpe4uvwgf0y-cmo1qb865003msqpebam78q19" onclick="onclickRoute(event, '/wiki/4ac2ce62/', 1)">1.软件工程变革</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/74d3077a/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a400bksqpeel84d9o4-cmo1qb859001isqpe9w7s3uf0" onclick="onclickRoute(event, '/wiki/74d3077a/', 1)">0.AI时代软件工程进化论</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            02.AICoding
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8a800crsqpehzq63x9i">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            IDE
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/783ca31a/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8a800crsqpehzq63x9i-cmo1qb86k004qsqpe8sbb785y" onclick="onclickRoute(event, '/wiki/783ca31a/', 1)">1.介绍几款开发工具</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/6d3688ac/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8a800crsqpehzq63x9i-cmo1qb86p0055sqpefxy43z5e" onclick="onclickRoute(event, '/wiki/6d3688ac/', 1)">2.CatPawAI分析</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8aa00d4sqpeabyi8542">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            PromptEngineering
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/bac9bb41/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8aa00d4sqpeabyi8542-cmo1qb86m004vsqpeal3kdzpp" onclick="onclickRoute(event, '/wiki/bac9bb41/', 1)">1.PromptEngineering介绍</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8aa00d9sqpe8gsoe9mj">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            SDD
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/bad7c5ba/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8aa00d9sqpe8gsoe9mj-cmo1qb86n0050sqpe7kt48gh7" onclick="onclickRoute(event, '/wiki/bad7c5ba/', 1)">1.SDD介绍及重要性</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/6cdb1659/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb8530010sqpe5s7rbxrv" onclick="onclickRoute(event, '/wiki/6cdb1659/', 1)">1.如何让AI帮你写好代码？</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/c0a6ce7e/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb850000tsqpehnu839tp" onclick="onclickRoute(event, '/wiki/c0a6ce7e/', 1)">2.AI时代的思维方向指南</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/7c40c2b3/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb852000ysqpe2dr952lz" onclick="onclickRoute(event, '/wiki/7c40c2b3/', 1)">3.AI对软件工程的影响</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/d88c1404/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb84z000qsqpefdwh1o8j" onclick="onclickRoute(event, '/wiki/d88c1404/', 1)">4.如何让AI长期稳定的帮你写代码</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/80e98d95/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89h009osqpehii2dp1y-cmo1qb851000vsqpe5fcqg3yh" onclick="onclickRoute(event, '/wiki/80e98d95/', 1)">5.AI知识平权带来的机遇和挑战</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            03.其它应用探索
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb8ab00dfsqpebwjn7amw">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            数字孪生
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/f78c89be/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb8ab00dfsqpebwjn7amw-cmo1qb86q0057sqpe5fog6yya" onclick="onclickRoute(event, '/wiki/f78c89be/', 1)">1.AI加数字孪生</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/6108925f/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb8530013sqpe786nhe2n" onclick="onclickRoute(event, '/wiki/6108925f/', 1)">1.深入浅出大模型微调应用</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/64d49170/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb8540015sqpe8nn4hdve" onclick="onclickRoute(event, '/wiki/64d49170/', 1)">2.如何应用AI做好开发(研发新范式)</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/931269ac/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb8550018sqpeg95f0udq" onclick="onclickRoute(event, '/wiki/931269ac/', 1)">3.做一个商店助手</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/75043ace/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb856001asqpe9k2e7czv" onclick="onclickRoute(event, '/wiki/75043ace/', 1)">4.无人超市技术方案</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/f4f6ae19/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb858001fsqpedg29990j" onclick="onclickRoute(event, '/wiki/f4f6ae19/', 1)">5.县域商业建设</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/d11878b/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb85a001nsqpe5ps3agmx" onclick="onclickRoute(event, '/wiki/d11878b/', 1)">6.商品识别技术方案</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/e6096c41/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb89m009ysqpehoyh5vi8-cmo1qb857001dsqpedorg4xpm" onclick="onclickRoute(event, '/wiki/e6096c41/', 1)">AI工业应用计划</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a600c3sqpecbn85wsy">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            04.研发范式
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/aiatwork/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a600c3sqpecbn85wsy-cmo1qb85a001ksqpe4cjddrg3" onclick="onclickRoute(event, '/wiki/aiatwork/', 1)">0.AI时代研发范式总结</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/aiatwork-pipeline/" data-id="_root-cmo1qb892008ysqpe4yf741qr-cmo1qb8a600c3sqpecbn85wsy-cmo1qb85b001psqpeai482bdk" onclick="onclickRoute(event, '/wiki/aiatwork-pipeline/', 1)">1.AI研发流程_定义研发新范式</a>
+                        </li>  </ul> 
+                    </li> 
+                     </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb88y008ssqpec7phd6s7">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            03.模型微调
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/12ce893a/" data-id="_root-cmo1qb88y008ssqpec7phd6s7-cmo1qb84l0003sqpee9obcxuq" onclick="onclickRoute(event, '/wiki/12ce893a/', 1)">模型微调概述</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb8a200b5sqpedo6o9q85">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            04.基础设施
+                        </a>
+                         <ul class="unstyled" id="tree"> 
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb8a200b5sqpedo6o9q85-cmo1qb8al00fusqpe1fdkeklw">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            deepseek
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/8dea1711/" data-id="_root-cmo1qb8a200b5sqpedo6o9q85-cmo1qb8al00fusqpe1fdkeklw-cmo1qb85s002vsqpeh8ao944l" onclick="onclickRoute(event, '/wiki/8dea1711/', 1)">1.Deepseek本地部署</a>
+                        </li>  </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb8a200b5sqpedo6o9q85-cmo1qb8af00epsqpegdxt7h41">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            数据中心
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/fb609298/" data-id="_root-cmo1qb8a200b5sqpedo6o9q85-cmo1qb8af00epsqpegdxt7h41-cmo1qb85q002qsqpegwfxaczz" onclick="onclickRoute(event, '/wiki/fb609298/', 1)">数据中心建设</a>
+                        </li>  </ul> 
+                    </li> 
+                     </ul> 
+                    </li> 
+                    
+                    <li class="directory">
+                        <a href="#" data-role="directory" data-id="_root-cmo1qb8990098sqpecjl70byg">
+                            <i class="fa fa-folder-o"></i>
+                            &nbsp;
+                            05.AI前沿跟踪
+                        </a>
+                         <ul class="unstyled" id="tree">  <li class="file">
+                            <a href="/wiki/ad56a055/" data-id="_root-cmo1qb8990098sqpecjl70byg-cmo1qb84p0008sqpe5nd43gyq" onclick="onclickRoute(event, '/wiki/ad56a055/', 1)">1.大模型技术发展和应用</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/b95d4f22/" data-id="_root-cmo1qb8990098sqpecjl70byg-cmo1qb84q0009sqpe6a0rcnuj" onclick="onclickRoute(event, '/wiki/b95d4f22/', 1)">2024模型竞赛</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/243490d2/" data-id="_root-cmo1qb8990098sqpecjl70byg-cmo1qb84r000bsqpe6rib8dq1" onclick="onclickRoute(event, '/wiki/243490d2/', 1)">2025智能体时代</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/3aeeaafc/" data-id="_root-cmo1qb8990098sqpecjl70byg-cmo1qb84r000csqpehmaicljz" onclick="onclickRoute(event, '/wiki/3aeeaafc/', 1)">20260107-AI行业年度观察</a>
+                        </li>  <li class="file">
+                            <a href="/wiki/c6a07b89/" data-id="_root-cmo1qb8990098sqpecjl70byg-cmo1qb84t000gsqpe2n77emru" onclick="onclickRoute(event, '/wiki/c6a07b89/', 1)">20260226-AI发展的核心领域方向</a>
+                        </li>  </ul> 
+                    </li> 
+                     <li class="file">
+                            <a href="/wiki/2ce0622/" data-id="_root-cmo1qb84o0006sqpefqwt8iem" onclick="onclickRoute(event, '/wiki/2ce0622/', 1)">大模型学习概述</a>
+                        </li>  </ul> 
+    </div>
+    <script>
+        onclickRoute = function(e, path) {
+            onclickRoute(e, path, 0)
+        }
+        onclickRoute = function(e, path, type) {
+            e.preventDefault();
+            // 添加 fullpage=1 参数表示整页打开
+            const separator = path.includes('?') ? '&' : '?';
+            const fullPath = path + separator + 'fullpage=1';
+            // 修改 URL（不刷新页面）
+            history.pushState({ articlePath: fullPath }, '', '#' + fullPath);
+            loadArticleContent(path, type);
+        }
+
+        expandCategories = function(path, type) {
+            if (type != 1) {
+                // 1. 先收起所有已展开的目录（重置状态）
+                $('#categories a[data-role="directory"]').each(function() {
+                    const $dirLink = $(this);
+                    const $icon = $dirLink.children('.fa');
+                    const $subtree = $dirLink.siblings('ul');
+                    
+                    // 只处理已展开的目录
+                    if ($icon.hasClass('fa-folder-open-o')) {
+                        $icon.removeClass('fa-folder-open-o').addClass('fa-folder-o');
+                        $subtree.slideUp({ duration: 100 });
+                    }
+                });
+            }
+
+            // 2. 查找对应文章项（兼容带#more后缀的URL）
+            const encodedPath = encodeURI(path);
+            let $articleLink = $(`#categories .file a[href="${encodedPath}"]`);
+            
+            // 若未找到，尝试去掉#more后缀查找
+            if (!$articleLink.length) {
+                const pathWithoutMore = path.split("#more")[0];
+                $articleLink = $(`#categories .file a[href="${pathWithoutMore}"]`);
+            }
+
+            // 若未找到，尝试去掉#more后缀查找
+            if (!$articleLink.length) {
+                const pathWithoutSection = path.split("?section")[0];
+                $articleLink = $(`#categories .file a[href="${pathWithoutSection}"]`);
+            }
+
+            if (!$articleLink.length) {
+                console.log('未找到对应的文章项');
+                return;
+            }
+
+            // 3. 展开目标目录层级
+            const articleId = $articleLink.data('id');
+            const idParts = articleId.split('-');
+            let currentId = '';
+
+            idParts.slice(0, -1).forEach((part, i) => { // 简化循环逻辑
+                currentId += (i === 0 ? '' : '-') + part;
+                const $dirLink = $(`#categories a[data-role="directory"][data-id="${currentId}"]`);
+                
+                if ($dirLink.length) {
+                    const $icon = $dirLink.children('.fa');
+                    const $subtree = $dirLink.siblings('ul');
+                    
+                    if (!$icon.hasClass('fa-folder-open-o')) {
+                        $icon.removeClass('fa-folder-o').addClass('fa-folder-open-o');
+                        $subtree.slideDown({ duration: 100 });
+                    }
+                }
+            });
+
+            // 4. 滚动到文章项位置（优化DOM查找）
+            const $articleItem = $articleLink.closest('li');
+            const scrollTop = $articleItem.offset().top - $('#categories').offset().top + $('#categories').scrollTop();
+            $('#categories').animate({ scrollTop }, 600);
+        }
+
+        postFetch = async function(path) {
+            try {
+                const response = await fetch(`${path}`);
+                if (!response.ok) {
+                    throw new Error(`加载 ${path} 失败`);
+                }
+                const html = await response.text();
+                const main = document.getElementById('main');
+                
+                // 解析HTML，提取内容部分
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(html, 'text/html');
+                
+                // 尝试获取 post-main 或 main 的内容
+                let content = doc.getElementById('post-main');
+                if (!content) {
+                    content = doc.getElementById('main');
+                }
+                if (!content) {
+                    content = doc.body;
+                }
+                
+                main.innerHTML = content.innerHTML;
+
+                renderPage(main, path)
+
+                // 重新执行scripts，让解密组件生效
+                const scripts = main.querySelectorAll('script[data-pjax]');
+                scripts.forEach(oldScript => {
+                const newScript = document.createElement('script');
+                    if (oldScript.src) {
+                        newScript.src = oldScript.src;
+                    } else {
+                        newScript.textContent = oldScript.textContent;
+                    }
+                    // 拷贝属性
+                    Array.from(oldScript.attributes).forEach(attr => {
+                        newScript.setAttribute(attr.name, attr.value);
+                    });
+                    document.body.appendChild(newScript);
+                });
+
+                // 检测并懒加载 MathJax（如果文章包含数学公式）
+                if (main.innerHTML.match(/\$\$?[\s\S]*?\$\$?/) || main.querySelector('.math')) {
+                    if (window.MathJax) {
+                        // MathJax 已加载，直接渲染
+                        MathJax.Hub.Queue(["Typeset", MathJax.Hub, main]);
+                    } else {
+                        // 动态加载 MathJax
+                        loadMathJax(main);
+                    }
+                }
+                
+                if (window.mermaid) {
+                    mermaid.init(undefined, document.querySelectorAll('.mermaid'));
+                }
+                addPostEventListener(path);
+                // 4. 新版 busuanzi 自动统计，无需手动调用                     
+            } catch (error) {
+                console.error(error);
+            }
+        }
+
+        renderPage = function(main, path) {
+            // 1. 如果当前页面根本没有 mermaid 代码块，就啥也不干，直接返回
+            if (!main.querySelector('.mermaid')) {
+                return;
+            }
+            // 2. 如果之前已经加载过 mermaid了（全局只加载一次，节省流量和性能）
+            if (window.mermaid) {
+                mermaid.initialize({ startOnLoad: true });  // 重新初始化配置
+                mermaid.init(undefined, main.querySelectorAll('.mermaid')); // 重新渲染当前页面的图
+                return;
+            }
+            // 3. 第一次遇到 mermaid，才真正动态加载 mermaid.min.js
+            const newScript = document.createElement('script');
+            //newScript.src = 'https://unpkg.com/mermaid@10/dist/mermaid.min.js';
+            newScript.src = '/libs/mermaid/10.9.5/mermaid.min.js'
+            newScript.crossOrigin = 'anonymous';
+            newScript.onload = function () {
+                // js 加载完成后再初始化
+                window.mermaid.initialize({
+                startOnLoad: false,      // 我们手动调用 init，不要它自动找整个 document
+                theme: 'default',        // 或 'forest'、'dark'、'neutral' 随便你
+                flowchart: { useMaxWidth: true },
+                securityLevel: 'loose'   // 允许 innerHTML 等，动态页面必须
+                });
+
+                // 只渲染当前容器里的 mermaid 代码块，不影响其他页面历史残留
+                window.mermaid.init(undefined, main.querySelectorAll('.mermaid'));
+            };
+            newScript.onerror = function () {
+                console.error('Mermaid 加载失败');
+            };
+            // 5. 把 script 标签塞到 head（或 body 末尾都行）
+            document.head.appendChild(newScript);
+        }
+
+        // 动态加载 MathJax
+        loadMathJax = function(container) {
+            // 配置 MathJax
+            window.MathJax = {
+                tex2jax: {
+                    inlineMath: [['$', '$'], ['\\$', '\\$']],
+                    displayMath: [['$$', '$$']]
+                },
+                jax: ["input/TeX", "output/HTML-CSS"],
+                "HTML-CSS": {
+                    webFont: "none",
+                    availableFonts: ["Asana Math", "STIX", "Latin Modern"],
+                    preferredFont: "Asana Math",
+                    imageFont: "TeX"
+                },
+                "SVG": {
+                    font: "STIX-Web",
+                    blacker: 0.01,
+                    linebreaks: { automatic: true }
+                },
+                showProcessingMessages: false,
+                messageStyle: "none",
+                showMathMenu: false,
+                menuSettings: { zoom: "Double-Click" }
+            };
+            
+            const script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-AMS_CHTML';
+            script.async = true;
+            script.onload = function() {
+                // 加载完成后渲染当前容器的公式
+                MathJax.Hub.Queue(["Typeset", MathJax.Hub, container]);
+            };
+            script.onerror = function() {
+                console.error('MathJax 加载失败');
+            };
+            document.head.appendChild(script);
+        }
+
+        // 监听(categories、tags等)点击事件，做链接的拦截处理
+        addPostEventListener = function(path) {
+            if (path === 'categories' || path === '/categories') {
+                $('.category-list-link').on('click', function(event) {
+                    event.preventDefault();
+                    const path = '#/' + $(this).attr('href');
+                    anchorInterceptor(path);
+                });
+            } else if (path === 'tags' || path === '/tags') {
+                $('.tag-cloud').on('click', 'a', function(event) {
+                    event.preventDefault();
+                    const path = '#/' +$(this).attr('href');
+                    anchorInterceptor(path);
+                });
+            }
+            // 检查整站/单页模式，切换按钮显示
+            updateViewModeToggle();
+            anchorComponentOnclick();
+            loadbackgroundColor();
+        }
+
+        // 更新整站/单页切换按钮显示
+        updateViewModeToggle = function() {
+            var container = document.getElementById('container');
+            var urlParams = new URLSearchParams(window.location.search);
+            var isFullPage = urlParams.get('fullpage') === '1';
+            
+            if (container || isFullPage || window.location.hash) {
+                // 整站模式，显示单页按钮
+                $('.to-fullpage').hide();
+                $('.to-singlepage').show();
+            } else {
+                // 单页模式，显示整站按钮
+                $('.to-fullpage').show();
+                $('.to-singlepage').hide();
+            }
+        }
+
+        loadbackgroundColor = function() {
+            const colorIndex = localStorage.getItem("ColorIndex");
+            const currentIndex = (colorIndex) % BackColors.length;
+            const newColor = BackColors[currentIndex];
+            changeBackgroundColor(newColor);
+        }
+
+        function checkUrlAndScroll() {
+            const params = new URLSearchParams(window.location.search);
+            const sectionId = params.get('section');
+            if (sectionId) {
+                scrollToSection(sectionId);
+            }
+        }
+
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                const y = el.getBoundingClientRect().top + window.scrollY - 60;
+                window.scrollTo({ top: y, behavior: 'smooth' });
+            }
+        }
+
+        // 首次加载检查
+        checkUrlAndScroll();
+
+
+        loadArticleContent = function(path, expandType) {
+            if('/' != path) {
+                postFetch(path);
+            } else {
+                postFetch('list');
+            }
+            console.log('path:' + path);
+            expandCategories(path, expandType);
+        }
+
+        handleHashRouteChange = function() {
+            var pathV = window.location.hash;
+            console.log(pathV)
+            var hash = window.location.hash.slice(2) || '';
+            // 移除查询参数
+            hash = hash.split('?')[0];
+            if(hash && hash !== '/') {
+                postFetch(hash);
+                expandCategories('/' + hash, 0);
+            } else {
+                postFetch('list');
+            }
+        }
+
+        // expand categories
+        listenCategories = function() {
+            var iconFolderOpenClass  = 'fa-folder-open-o';
+            var iconFolderCloseClass = 'fa-folder-o';
+            var iconAllExpandClass = 'fa-angle-double-down';
+            var iconAllPackClass = 'fa-angle-double-up';
+            // Handle directory-tree expansion:
+            // 左键单独展开目录
+            $(document).on('click', '#categories a[data-role="directory"]', function (event) {
+                event.preventDefault();
+                var icon = $(this).children('.fa');
+                var expanded = icon.hasClass(iconFolderOpenClass);
+                var subtree = $(this).siblings('ul');
+                icon.removeClass(iconFolderOpenClass).removeClass(iconFolderCloseClass);
+                if (expanded) {
+                    if (typeof subtree != 'undefined') {
+                        subtree.slideUp({ duration: 100 });
+                    }
+                    icon.addClass(iconFolderCloseClass);
+                } else {
+                    if (typeof subtree != 'undefined') {
+                        subtree.slideDown({ duration: 100 });
+                    }
+                    icon.addClass(iconFolderOpenClass);
+                }
+            });
+            // 右键展开下属所有目录
+            $('#categories a[data-role="directory"]').bind("contextmenu", function(event){
+                event.preventDefault();
+                
+                var icon = $(this).children('.fa');
+                var expanded = icon.hasClass(iconFolderOpenClass);
+                var listNode = $(this).siblings('ul');
+                var subtrees = $.merge(listNode.find('li ul'), listNode);
+                var icons = $.merge(listNode.find('.fa'), icon);
+                icons.removeClass(iconFolderOpenClass).removeClass(iconFolderCloseClass);
+                if(expanded) {
+                    subtrees.slideUp({ duration: 100 });
+                    icons.addClass(iconFolderCloseClass);
+                } else {
+                    subtrees.slideDown({ duration: 100 });
+                    icons.addClass(iconFolderOpenClass);
+                }
+            })
+            // 展开关闭所有目录按钮
+            $(document).on('click', '#allExpand', function (event) {
+                event.preventDefault();
+                
+                var icon = $(this).children('.fa');
+                var expanded = icon.hasClass(iconAllExpandClass);
+                icon.removeClass(iconAllExpandClass).removeClass(iconAllPackClass);
+                if(expanded) {
+                    // 使用与文件夹点击事件一致的图标类名
+                    $('#sidebar .fa.' + iconFolderCloseClass).removeClass(iconFolderCloseClass).addClass(iconFolderOpenClass);
+                    $('#categories li ul').slideDown({ duration: 100 });
+                    icon.addClass(iconAllPackClass);
+                } else {
+                    // 使用与文件夹点击事件一致的图标类名
+                    $('#sidebar .fa.' + iconFolderOpenClass).removeClass(iconFolderOpenClass).addClass(iconFolderCloseClass);
+                    $('#categories li ul').slideUp({ duration: 100 });
+                    icon.addClass(iconAllExpandClass);
+                }
+            });
+        }
+  
+        $(document).ready(function() {
+            // init route change
+            handleHashRouteChange();
+            // listen hash change
+            window.addEventListener('hashchange', handleHashRouteChange);
+            // listen categories
+            listenCategories();
+        });
+    </script>
+
+    
+        
+    <div class="widget-wrap">
+        <h3 class="widget-title"><span>recent</span></h3>
+        <div class="widget">
+            <ul id="recent-post" class="no-thumbnail">
+                
+                    <li>
+                        <div class="item-inner">
+                            
+                            
+                                
+                            
+                            <p class="item-title">
+                                <a href="/wiki/aiatwork/" class="title" onclick="onclickRoute(event, '/wiki/aiatwork/')">
+                                    AI时代研发范式总结
+                                </a>
+                            </p>
+                            <p class="item-meta">
+                                <span class="item-category">
+                                    <a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/">02.Agent应用</a>
+                                </span>
+                                <span class="item-date">
+                                    <time datetime="2026-04-03T03:55:57.000Z">04-03</time>
+                                </span>
+                            </p>
+                        </div>
+                    </li>
+                
+                    <li>
+                        <div class="item-inner">
+                            
+                            
+                                
+                            
+                            <p class="item-title">
+                                <a href="/wiki/aiatwork-pipeline/" class="title" onclick="onclickRoute(event, '/wiki/aiatwork-pipeline/')">
+                                    AI研发流程_定义研发新范式
+                                </a>
+                            </p>
+                            <p class="item-meta">
+                                <span class="item-category">
+                                    <a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/">02.Agent应用</a>
+                                </span>
+                                <span class="item-date">
+                                    <time datetime="2026-04-03T03:55:57.000Z">04-03</time>
+                                </span>
+                            </p>
+                        </div>
+                    </li>
+                
+                    <li>
+                        <div class="item-inner">
+                            
+                            
+                            <p class="item-title">
+                                <a href="/wiki/openclaw-agent-collaboration/" class="title" onclick="onclickRoute(event, '/wiki/openclaw-agent-collaboration/')">
+                                    OpenClaw Agent 协作全景解析
+                                </a>
+                            </p>
+                            <p class="item-meta">
+                                <span class="item-category">
+                                    <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a>
+                                </span>
+                                <span class="item-date">
+                                    <time datetime="2026-03-28T20:44:00.000Z">03-29</time>
+                                </span>
+                            </p>
+                        </div>
+                    </li>
+                
+            </ul>
+        </div>
+    </div>
+
+    
+        
+    <div class="widget-wrap widget-list">
+        <h3 class="widget-title"><span>links</span></h3>
+        <div class="widget">
+            <ul>
+                
+                    <!-- <li> -->
+                        <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/quanoc/">Github</a>
+                    <!-- </li> -->
+                
+                    <!-- <li> -->
+                        <a target="_blank" rel="external nofollow noopener noreferrer" href="https://claw.waisec.cn">ClawWiki</a>
+                    <!-- </li> -->
+                
+            </ul>
+        </div>
+    </div>
+
+
+    
+</aside>
+            
+            <div id="toolbar-mid">
+                <button id="toggle-sidebar" class="toggle-btn" title="收起/展开侧边栏">
+                    <span id="toggle-sidebar-btn" style="color: #38b7ea;" class="fa fa-angle-left"></span>
+                </button>
+            </div>
+            <section id="main"><!-- index layout - 全局的layout布局页面, 包含sidebar, header, footer, article布局 -->
+</section>    
+        </div>
+        <footer id="footer">
+    <div class="outer">
+        <div id="footer-info" class="inner">
+            Novus &copy; 2026 
+            <a rel="external nofollow noopener noreferrer" target="_blank" href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png"></a>
+            <br> Powered by <a href="http://hexo.io/" target="_blank" rel="external nofollow noopener noreferrer">Hexo</a>. Theme - <a target="_blank" rel="external nofollow noopener noreferrer" href="https://github.com/quanoc/hexo-theme-Quinoa">Quinoa</a>
+            
+                <br>
+                <i class="fa fa-eye"></i> <span id="busuanzi_site_pv">...</span>
+                &nbsp;|&nbsp;
+                <i class="fa fa-user"></i> <span id="busuanzi_site_uv">...</span>
+            
+        </div>
+    </div>
+</footer>
+
+        
+
+    <!-- lightgallery JS 由 main.js 动态加载 -->
+
+
+
+<!-- Custom Scripts -->
+
+<script src="/js/main.js"></script>
+
+
+    </div>
+    <div id="music-player-container">
+        <iframe id="music-player" title="网易云音乐" data-src="https://music.163.com/outchain/player?type=0&id=17829322559&auto=1&height=120">
+        </iframe>
+    </div>
+    <div id="toTop" class="fa fa-angle-up"></div>
+    <div id="music-player-fade" class="fa fa-play-circle"></div>
+</body>
+</html>
+
+
+
+<script>
+    // anchorInterceptor
+    anchorInterceptor = function(path) {
+        // 添加 fullpage=1 参数表示整页打开
+        const separator = path.includes('?') ? '&' : '?';
+        const fullPath = path + separator + 'fullpage=1';
+        // change hash to trigger route change
+        window.location.hash = fullPath;
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        var container = document.getElementById('container');
+        
+        // 检查URL中是否有 fullpage=1 参数
+        var urlParams = new URLSearchParams(window.location.search);
+        var isFullPage = urlParams.get('fullpage') === '1';
+        
+        // 如果有 container（完整布局）或者 fullpage=1，执行跳转
+        if (container || isFullPage) {
+            var path = window.location.pathname;
+            var origin = window.location.origin;
+            console.log('path:',path, '\norigin:',origin);
+            console.log('document:', document);
+            // 如果已经在 hash 路由中，不需要跳转
+            if (window.location.hash) {
+                return;
+            }
+            // 如果path是根路径，跳转到首页hash
+            if (path === '/' || path === '' || path === '/index.html') {
+                window.location.href = origin + '#/';
+            } else {
+                window.location.href = origin + '#' + path;
+            }
+        }
+        // 否则不跳转，需要加载js、css来渲染单页面
+    });
+
+    // 切换到单页模式
+    switchToSinglePage = function() {
+        // 获取当前文章路径（从hash中提取或从pathname）
+        var path = window.location.hash ? window.location.hash.slice(1) : window.location.pathname;
+        // 移除fullpage参数
+        path = path.replace(/[?&]fullpage=1/, '');
+        // 在新标签页打开完整URL
+        window.open(window.location.origin + path, '_blank');
+    }
+
+    $(document).ready(function() {
+        if ($('#toggle-sidebar-btn').hasClass('fa-angle-right')) {
+            $('.page-indent').toggleClass('collapsed');
+            $('.article-meta').toggleClass('collapsed');
+            $('.article-more-link').toggleClass('collapsed');
+        }
+        const colorIndex = localStorage.getItem("ColorIndex");
+        // init color
+        changeBackgroundColor(BackColors[colorIndex]);
+    });
+
+    anchorComponentOnclick = function(event) {
+        // 文章的头链接 | 点击监听
+        $('.article-category-link').on('click', function(event) {
+            event.preventDefault();
+            const path = $(this).attr('href');
+            anchorInterceptor(path);
+        });
+        // 目录的跳转 | 点击监听
+        $('.toc-link').on('click', function(event) {
+            event.preventDefault();
+            const params = new URLSearchParams(window.location.search);
+            //const sectionId = $(this).attr('href').replace('?section=', '');
+            // 更新 URL，但不刷新页面
+            const idx = decodeURIComponent($(this).attr('href')).slice(1);
+            if (idx != 'ndefined') {
+                params.set('section', idx);
+                const curPath = window.location.pathname + window.location.hash.split('?section=')[0];
+                const newUrl = curPath + '?' + params.toString();
+                window.history.pushState({}, '', newUrl);
+                // 滚动到对应位置
+                scrollToSection(idx);
+            }
+        });
+        $('.tag-link-link').on('click', function(event) {
+            event.preventDefault();
+            const path = $(this).attr('href');
+            anchorInterceptor(path);
+        });
+        $('#page-nav').on('click', 'a', function(event) {
+            event.preventDefault();
+            const path = $(this).attr('href');
+            anchorInterceptor(path);
+        });
+    }
+</script>
+</html>

@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Novus·Wiki | 个人知识库</title>
+  <icon>https://www.gravatar.com/avatar/600e13b05b793a0ea6c84f7c69bfc730</icon>
+  
+  <link href="/atom.xml" rel="self"/>
+  
+  <link href="https://waisec.cn/"/>
+  <updated>2026-04-04T10:50:44.782Z</updated>
+  <id>https://waisec.cn/</id>
+  
+  <author>
+    <name>Novus</name>
+    <email>quantumcs@sina.com</email>
+  </author>
+  
+  <generator uri="http://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>0.AI时代研发范式总结</title>
+    <link href="https://waisec.cn/wiki/aiatwork/"/>
+    <id>https://waisec.cn/wiki/aiatwork/</id>
+    <published>2026-04-03T03:55:57.000Z</published>
+    <updated>2026-04-04T10:50:44.782Z</updated>
+    
+    <summary type="html">
+    
+      这是一篇加密文章，需要密码才能继续阅读。
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="04.研发范式" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/04-%E7%A0%94%E5%8F%91%E8%8C%83%E5%BC%8F/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="private" scheme="https://waisec.cn/tags/private/"/>
+    
+      <category term="研发范式" scheme="https://waisec.cn/tags/%E7%A0%94%E5%8F%91%E8%8C%83%E5%BC%8F/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>1.AI研发流程_定义研发新范式</title>
+    <link href="https://waisec.cn/wiki/aiatwork-pipeline/"/>
+    <id>https://waisec.cn/wiki/aiatwork-pipeline/</id>
+    <published>2026-04-03T03:55:57.000Z</published>
+    <updated>2026-04-04T10:11:12.501Z</updated>
+    
+    <summary type="html">
+    
+      这是一篇加密文章，需要密码才能继续阅读。
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="04.研发范式" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/04-%E7%A0%94%E5%8F%91%E8%8C%83%E5%BC%8F/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="private" scheme="https://waisec.cn/tags/private/"/>
+    
+      <category term="研发范式" scheme="https://waisec.cn/tags/%E7%A0%94%E5%8F%91%E8%8C%83%E5%BC%8F/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>OpenClaw Agent 协作全景解析</title>
+    <link href="https://waisec.cn/wiki/openclaw-agent-collaboration/"/>
+    <id>https://waisec.cn/wiki/openclaw-agent-collaboration/</id>
+    <published>2026-03-28T20:44:00.000Z</published>
+    <updated>2026-03-28T20:44:00.000Z</updated>
+    
+    <summary type="html">
+    
+      &lt;h1 id=&quot;Agent-协作解析：spawn、send、ACP、subagent-与-Ping-Pong-的关系与限制&quot;&gt;&lt;a href=&quot;#Agent-协作解析：spawn、send、ACP、subagent-与-Ping-Pong-的关系与限制&quot; class=&quot;headerlink&quot; title=&quot;Agent 协作解析：spawn、send、ACP、subagent 与 Ping-Pong 的关系与限制&quot;&gt;&lt;/a&gt;Agent 协作解析：spawn、send、ACP、subagent 与 Ping-Pong 的关系与限制&lt;/h1&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;源码路径&lt;/strong&gt;: &lt;code&gt;~/WorkBuddy/20260327195403/openclaw&lt;/code&gt;&lt;br&gt;&lt;strong&gt;关键文件&lt;/strong&gt;: &lt;code&gt;src/agents/acp-spawn.ts&lt;/code&gt;、&lt;code&gt;src/agents/tools/sessions-send-tool.ts&lt;/code&gt;、&lt;code&gt;src/agents/tools/sessions-send-tool.a2a.ts&lt;/code&gt;、&lt;code&gt;src/agents/tools/sessions-send-helpers.ts&lt;/code&gt;、&lt;code&gt;src/agents/tools/sessions-spawn-tool.ts&lt;/code&gt;、&lt;code&gt;src/agents/tools/sessions-helpers.ts&lt;/code&gt;、&lt;code&gt;src/acp/policy.ts&lt;/code&gt;、&lt;code&gt;src/plugins/config-state.ts&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+    
+    </summary>
+    
+      <category term="01.Agent原理" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/"/>
+    
+      <category term="03_Agent架构" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/03-Agent%E6%9E%B6%E6%9E%84/"/>
+    
+    
+      <category term="OpenClaw" scheme="https://waisec.cn/tags/OpenClaw/"/>
+    
+      <category term="AI Agent" scheme="https://waisec.cn/tags/AI-Agent/"/>
+    
+      <category term="源码解读" scheme="https://waisec.cn/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E8%AF%BB/"/>
+    
+      <category term="多 Agent" scheme="https://waisec.cn/tags/%E5%A4%9A-Agent/"/>
+    
+      <category term="ACP" scheme="https://waisec.cn/tags/ACP/"/>
+    
+      <category term="A2A" scheme="https://waisec.cn/tags/A2A/"/>
+    
+      <category term="Ping-Pong" scheme="https://waisec.cn/tags/Ping-Pong/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>6.OpenClaw多Agent协作解读</title>
+    <link href="https://waisec.cn/wiki/openclaw-multi-agent-channel/"/>
+    <id>https://waisec.cn/wiki/openclaw-multi-agent-channel/</id>
+    <published>2026-03-28T14:16:00.000Z</published>
+    <updated>2026-03-28T14:16:00.000Z</updated>
+    
+    <summary type="html">
+    
+      &lt;h1 id=&quot;OpenClaw-多-Agent-持久化交互与-Channel-Agent-协作机制深度解读&quot;&gt;&lt;a href=&quot;#OpenClaw-多-Agent-持久化交互与-Channel-Agent-协作机制深度解读&quot; class=&quot;headerlink&quot; title=&quot;OpenClaw 多 Agent 持久化交互与 Channel-Agent 协作机制深度解读&quot;&gt;&lt;/a&gt;OpenClaw 多 Agent 持久化交互与 Channel-Agent 协作机制深度解读&lt;/h1&gt;&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;源码路径&lt;/strong&gt;: &lt;code&gt;~/WorkBuddy/20260327195403/openclaw&lt;/code&gt;&lt;br&gt;&lt;strong&gt;版本&lt;/strong&gt;: latest（2026年初）&lt;br&gt;&lt;strong&gt;关键文件&lt;/strong&gt;: &lt;code&gt;src/agents/acp-spawn.ts&lt;/code&gt;、&lt;code&gt;src/agents/subagent-control.ts&lt;/code&gt;、&lt;code&gt;src/agents/subagent-announce.ts&lt;/code&gt;、&lt;code&gt;src/config/types.agents.ts&lt;/code&gt;、&lt;code&gt;src/channels/plugins/binding-types.ts&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+    
+    </summary>
+    
+      <category term="01.Agent原理" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/"/>
+    
+      <category term="03_Agent架构" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/03-Agent%E6%9E%B6%E6%9E%84/"/>
+    
+    
+      <category term="OpenClaw" scheme="https://waisec.cn/tags/OpenClaw/"/>
+    
+      <category term="AI Agent" scheme="https://waisec.cn/tags/AI-Agent/"/>
+    
+      <category term="源码解读" scheme="https://waisec.cn/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E8%AF%BB/"/>
+    
+      <category term="多 Agent" scheme="https://waisec.cn/tags/%E5%A4%9A-Agent/"/>
+    
+      <category term="Channel" scheme="https://waisec.cn/tags/Channel/"/>
+    
+      <category term="ACP" scheme="https://waisec.cn/tags/ACP/"/>
+    
+      <category term="协作机制" scheme="https://waisec.cn/tags/%E5%8D%8F%E4%BD%9C%E6%9C%BA%E5%88%B6/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>2.Claude Code Skill 完整指南</title>
+    <link href="https://waisec.cn/wiki/84fcddf1/"/>
+    <id>https://waisec.cn/wiki/84fcddf1/</id>
+    <published>2026-03-18T03:55:57.000Z</published>
+    <updated>2026-03-17T17:22:30.412Z</updated>
+    
+    <summary type="html">
+    
+      Claude Code Skill 完整指南
+    
+    </summary>
+    
+      <category term="00.基础入门" scheme="https://waisec.cn/categories/00-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8/"/>
+    
+      <category term="大模型学习" scheme="https://waisec.cn/categories/00-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AD%A6%E4%B9%A0/"/>
+    
+      <category term="Skills" scheme="https://waisec.cn/categories/00-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AD%A6%E4%B9%A0/Skills/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="Skill" scheme="https://waisec.cn/tags/Skill/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>3.Skill案例 - tech-solution</title>
+    <link href="https://waisec.cn/wiki/3312552/"/>
+    <id>https://waisec.cn/wiki/3312552/</id>
+    <published>2026-03-18T03:55:57.000Z</published>
+    <updated>2026-03-17T17:27:40.876Z</updated>
+    
+    <summary type="html">
+    
+      Skill案例 - tech-solution
+    
+    </summary>
+    
+      <category term="00.基础入门" scheme="https://waisec.cn/categories/00-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8/"/>
+    
+      <category term="大模型学习" scheme="https://waisec.cn/categories/00-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AD%A6%E4%B9%A0/"/>
+    
+      <category term="Skills" scheme="https://waisec.cn/categories/00-%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%AD%A6%E4%B9%A0/Skills/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="Skill" scheme="https://waisec.cn/tags/Skill/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>0.AI时代软件工程进化论</title>
+    <link href="https://waisec.cn/wiki/74d3077a/"/>
+    <id>https://waisec.cn/wiki/74d3077a/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-15T09:55:35.303Z</updated>
+    
+    <summary type="html">
+    
+      AI颠覆了软件开发范式，智能化水平还在不断提升，本文系统的介绍软件工程进化论，帮助大家应用AI升级软件工程，提升开发效率。
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>2.建设方案案例</title>
+    <link href="https://waisec.cn/wiki/347aab98/"/>
+    <id>https://waisec.cn/wiki/347aab98/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-16T18:31:09.732Z</updated>
+    
+    <summary type="html">
+    
+      建设方案案例
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="2AI研发体系落地" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/2AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E8%90%BD%E5%9C%B0/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>1.从0_1建设实施方案</title>
+    <link href="https://waisec.cn/wiki/f1278867/"/>
+    <id>https://waisec.cn/wiki/f1278867/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-16T18:31:13.952Z</updated>
+    
+    <summary type="html">
+    
+      从0_1建设实施方案_计划书
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="2AI研发体系落地" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/2AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E8%90%BD%E5%9C%B0/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>3_1.资料_项目分析及发展规划</title>
+    <link href="https://waisec.cn/wiki/20d9a902/"/>
+    <id>https://waisec.cn/wiki/20d9a902/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-16T18:32:23.588Z</updated>
+    
+    <summary type="html">
+    
+      资料_项目分析及发展规划
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="2AI研发体系落地" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/2AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E8%90%BD%E5%9C%B0/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>4.AgentTeam赋能研发流程</title>
+    <link href="https://waisec.cn/wiki/fb6c6ff3/"/>
+    <id>https://waisec.cn/wiki/fb6c6ff3/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-21T16:27:52.965Z</updated>
+    
+    <summary type="html">
+    
+      AgentTeam赋能研发流程
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="2AI研发体系落地" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/2AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E8%90%BD%E5%9C%B0/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>0_3.多Agent研发体系构建(探索)</title>
+    <link href="https://waisec.cn/wiki/88abad46/"/>
+    <id>https://waisec.cn/wiki/88abad46/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-16T18:39:43.099Z</updated>
+    
+    <summary type="html">
+    
+      多Agent研发体系构建
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="3AI研发体系智能化" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/3AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E6%99%BA%E8%83%BD%E5%8C%96/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>3.编码实现阶段</title>
+    <link href="https://waisec.cn/wiki/41472e29/"/>
+    <id>https://waisec.cn/wiki/41472e29/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-15T19:04:03.893Z</updated>
+    
+    <summary type="html">
+    
+      AI提效落地动作-编码实现阶段
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="3AI研发体系智能化" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/3AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E6%99%BA%E8%83%BD%E5%8C%96/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>0_4.AgentTeam 研发团队技术方案</title>
+    <link href="https://waisec.cn/wiki/a7b1fb54/"/>
+    <id>https://waisec.cn/wiki/a7b1fb54/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-18T15:27:05.535Z</updated>
+    
+    <summary type="html">
+    
+      多Agent研发体系构建
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="3AI研发体系智能化" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/3AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E6%99%BA%E8%83%BD%E5%8C%96/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>0_2.AI提效落地整体设计</title>
+    <link href="https://waisec.cn/wiki/d60dda05/"/>
+    <id>https://waisec.cn/wiki/d60dda05/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-15T06:44:12.425Z</updated>
+    
+    <summary type="html">
+    
+      AI提效落地整体设计
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="3AI研发体系智能化" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/3AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E6%99%BA%E8%83%BD%E5%8C%96/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>0_1.研发平台与Agent集成</title>
+    <link href="https://waisec.cn/wiki/28fda9af/"/>
+    <id>https://waisec.cn/wiki/28fda9af/</id>
+    <published>2026-03-14T03:55:57.000Z</published>
+    <updated>2026-03-15T07:01:45.155Z</updated>
+    
+    <summary type="html">
+    
+      研发平台与Agent集成整体方案
+    
+    </summary>
+    
+      <category term="02.Agent应用" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/"/>
+    
+      <category term="01.软件工程" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+      <category term="3AI研发体系智能化" scheme="https://waisec.cn/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/3AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E6%99%BA%E8%83%BD%E5%8C%96/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+      <category term="AICoding" scheme="https://waisec.cn/tags/AICoding/"/>
+    
+      <category term="软件工程" scheme="https://waisec.cn/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>5. 企业AI智能体构建指南</title>
+    <link href="https://waisec.cn/wiki/145be1bf/"/>
+    <id>https://waisec.cn/wiki/145be1bf/</id>
+    <published>2026-03-12T03:55:57.000Z</published>
+    <updated>2026-03-29T07:00:17.829Z</updated>
+    
+    <summary type="html">
+    
+      本指南针对不同规模和类型的企业，提供未来5-10年AI智能体构建的系统性指导，涵盖问题定位、技术选型、实施路线图和最佳实践。
+    
+    </summary>
+    
+      <category term="01.Agent原理" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/"/>
+    
+      <category term="03_Agent架构" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/03-Agent%E6%9E%B6%E6%9E%84/"/>
+    
+    
+      <category term="LLM" scheme="https://waisec.cn/tags/LLM/"/>
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>2.当前 Agent形态分类</title>
+    <link href="https://waisec.cn/wiki/f2bec466/"/>
+    <id>https://waisec.cn/wiki/f2bec466/</id>
+    <published>2026-03-08T03:55:57.000Z</published>
+    <updated>2026-03-15T06:04:34.742Z</updated>
+    
+    <summary type="html">
+    
+      
+      
+        &lt;h1 id=&quot;当前-Agent形态分类&quot;&gt;&lt;a href=&quot;#当前-Agent形态分类&quot; class=&quot;headerlink&quot; title=&quot;当前 Agent形态分类&quot;&gt;&lt;/a&gt;当前 Agent形态分类&lt;/h1&gt;&lt;h2 id=&quot;一、按交互方式分类&quot;&gt;&lt;a href=&quot;#一、按交互方式分类&quot; class=&quot;headerlink&quot; title=&quot;一、按交互方式分类&quot;&gt;&lt;/a&gt;一、按交互方式分类&lt;/h
+      
+    
+    </summary>
+    
+      <category term="01.Agent原理" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/"/>
+    
+      <category term="01_Agent认识" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/01-Agent%E8%AE%A4%E8%AF%86/"/>
+    
+    
+      <category term="LLM" scheme="https://waisec.cn/tags/LLM/"/>
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>1.2026年Agent顶级框架解读</title>
+    <link href="https://waisec.cn/wiki/bbba35e0-agent-framework/"/>
+    <id>https://waisec.cn/wiki/bbba35e0-agent-framework/</id>
+    <published>2026-03-08T03:55:57.000Z</published>
+    <updated>2026-03-08T17:37:03.360Z</updated>
+    
+    <summary type="html">
+    
+      &lt;h1 id=&quot;2026-年-14-个-Agent-顶级框架深度解读&quot;&gt;&lt;a href=&quot;#2026-年-14-个-Agent-顶级框架深度解读&quot; class=&quot;headerlink&quot; title=&quot;2026 年 14 个 Agent 顶级框架深度解读&quot;&gt;&lt;/a&gt;2026 年 14 个 Agent 顶级框架深度解读&lt;/h1&gt;&lt;blockquote&gt;
+&lt;p&gt;AI Agent 正在从实验室走向生产。框架格局从”百花齐放”收敛为清晰的梯队分布——本文系统梳理当下最值得关注的 14 个框架，覆盖架构设计、核心特性、优缺点与适用场景，帮助你在技术选型时少走弯路。&lt;/p&gt;
+&lt;/blockquote&gt;
+    
+    </summary>
+    
+      <category term="01.Agent原理" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/"/>
+    
+      <category term="01_Agent认识" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/01-Agent%E8%AE%A4%E8%AF%86/"/>
+    
+    
+      <category term="LLM" scheme="https://waisec.cn/tags/LLM/"/>
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>1.AgentBuilder技术方案</title>
+    <link href="https://waisec.cn/wiki/a5ce6135-agent-builder/"/>
+    <id>https://waisec.cn/wiki/a5ce6135-agent-builder/</id>
+    <published>2026-03-08T03:55:57.000Z</published>
+    <updated>2026-03-14T17:27:17.004Z</updated>
+    
+    <summary type="html">
+    
+      企业级Agent平台
+    
+    </summary>
+    
+      <category term="01.Agent原理" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/"/>
+    
+      <category term="01_Agent认识" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/01-Agent%E8%AE%A4%E8%AF%86/"/>
+    
+      <category term="01_AgentBuilder" scheme="https://waisec.cn/categories/01-Agent%E5%8E%9F%E7%90%86/01-Agent%E8%AE%A4%E8%AF%86/01-AgentBuilder/"/>
+    
+    
+      <category term="Agent" scheme="https://waisec.cn/tags/Agent/"/>
+    
+  </entry>
+  
+</feed>
