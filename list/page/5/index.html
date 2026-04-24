@@ -68,7 +68,9 @@
 <body>
     <section id="post-main">
         
-<article id="post-01.Agent原理/03_Agent架构/001.Agent分类与主流产品框架" class="article article-type-post">
+<article id="post-01.Agent原理/Agent构建概述" class="article article-type-post">
+    
+        <meta name="referrer" content="no-referrer">
     
     <!-- 支持csv数据的表格化显示 -->
     
@@ -82,7 +84,7 @@
                         
     <div class="article-category">
     	<i class="fa fa-folder"></i>
-        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/03-Agent%E6%9E%B6%E6%9E%84/">03_Agent架构</a>
+        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a>
     </div>
 
                         
@@ -111,7 +113,7 @@
                         
                         <div class="article-meta-button view-mode-toggle" style="float: right;">
                             <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
-                            <a href="/wiki/69ae6d05/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
+                            <a href="/wiki/50fdba4b/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
                         </div>
                         <script>
                         (function() {
@@ -138,7 +140,143 @@
 
     
         <h1 itemprop="name headline">
-            <a class="article-title" href="/wiki/69ae6d05/" onclick="onclickRoute(event, '/wiki/69ae6d05/')">Agent分类与主流产品框架</a>
+            <a class="article-title" href="/wiki/50fdba4b/" onclick="onclickRoute(event, '/wiki/50fdba4b/')">Agent构建概述</a>
+        </h1>
+    
+
+            </header>
+        
+        
+        <div class="article-entry page-indent" itemprop="articleBody text">
+        
+        
+            
+                
+                <p>系统的介绍AI Agent构建的方法</p>
+            
+        
+        
+            </div> 
+            <div class="article-more-link">
+                <a href="/wiki/50fdba4b/#more" onclick="onclickRoute(event, '/wiki/50fdba4b/#more')">Read More</a>
+            </div>
+        
+        <footer class="article-footer">
+        </footer>
+    </div>
+</article>
+
+
+
+
+
+
+
+<!-- 添加表格样式 -->
+<style type="text/css">
+.table-container table {
+    border: 2px solid #dfe1e2;
+    /* min-width: 70%; */
+}
+._table {
+    border: 2px solid #dfe1e2;
+}
+._table th {
+    font-weight: bold;
+    border: 1px solid #dfe1e2;
+    padding: 0.5em;
+    background-color: #f0f0f0;
+}
+._table td{
+    border: 1px solid #dfe1e2;
+    padding: 10px 5px;
+}
+.table-container th {
+    font-weight: bold;
+    border: 1px solid #dfe1e2;
+    padding: 0.5em;
+    background-color: #f0f0f0;
+}
+.table-container td{
+    border: 1px solid #dfe1e2;
+    padding: 10px 5px;
+}
+</style>
+
+
+    
+        
+<article id="post-01.Agent原理/02.Agent上下文构建/001.Agent上下文构建" class="article article-type-post">
+    
+    <!-- 支持csv数据的表格化显示 -->
+    
+    
+    <div class="article-inner post-body">
+        
+        
+            <header class="article-header page-indent">
+                
+                    <div class="article-meta">
+                        
+    <div class="article-category">
+    	<i class="fa fa-folder"></i>
+        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/02-Agent%E4%B8%8A%E4%B8%8B%E6%96%87%E6%9E%84%E5%BB%BA/">02.Agent上下文构建</a>
+    </div>
+
+                        
+    <div class="article-tag">
+        <i class="fa fa-tag"></i>
+        <a class="tag-link-link" href="/tags/Agent/" rel="tag">Agent</a>, <a class="tag-link-link" href="/tags/LLM/" rel="tag">LLM</a>
+    </div>
+
+                        
+    <div class="article-date">
+        <i class="fa fa-calendar"></i>
+        
+        <a href="/archives/2026/01/" onclick="onclickRoute(event, '/archives/2026/01/')">
+            <time datetime="2026-01-20T03:55:57.000Z" itemprop="datePublished">2026-01-20</time>
+        </a>
+    </div>
+
+
+
+                        <meta name="keywords" content="LLM,Agent">
+                        
+                        
+                            <i class="fa fa-bar-chart"></i>
+                            <span id="busuanzi_page_pv">...</span>    
+                        
+                        
+                        <div class="article-meta-button view-mode-toggle" style="float: right;">
+                            <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
+                            <a href="/wiki/8418cad2/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
+                        </div>
+                        <script>
+                        (function() {
+                            // 检查是否在整站模式（有container或fullpage=1参数）
+                            var container = document.getElementById('container');
+                            var urlParams = new URLSearchParams(window.location.search);
+                            var isFullPage = urlParams.get('fullpage') === '1';
+                            
+                            if (container || isFullPage || window.location.hash) {
+                                // 整站模式，显示单页按钮
+                                document.querySelector('.to-fullpage').style.display = 'none';
+                                document.querySelector('.to-singlepage').style.display = 'inline';
+                            }
+                        })();
+                        </script>
+                    </div>
+                
+                
+    <!-- 如果title是数字开头，则去掉数字 -->
+    
+    
+        
+    
+
+    
+        <h1 itemprop="name headline">
+            <a class="article-title" href="/wiki/8418cad2/" onclick="onclickRoute(event, '/wiki/8418cad2/')">Agent上下文构建</a>
         </h1>
     
 
@@ -154,39 +292,154 @@
                     
                     
                 
-                    
-                    
-                
-                    
-                    
-                
-                    
-                    
-                
-                    
-                    
-                
-                
-                    
-                    <p></p><p>Agent全景：分类、流程、主流产品</p>
-<div>
-
-<div style="background:linear-gradient(135deg,#eff6ff,#f0f9ff);border-left:4px solid #3b82f6;border-radius:8px;padding:16px 20px;margin:16px 0; font-family:'PingFang SC','Microsoft YaHei',sans-serif">
-<b style="color:#1e40af">📋 摘要</b><br>
-<p>
-                
             
         
         
-            </p></div> 
-            <div class="article-more-link">
-                <a href="/wiki/69ae6d05/#more" onclick="onclickRoute(event, '/wiki/69ae6d05/#more')">Read More</a>
+            
             </div>
         
         <footer class="article-footer">
         </footer>
     </div>
-</div></div></article>
+</article>
+
+
+
+
+
+
+
+<!-- 添加表格样式 -->
+<style type="text/css">
+.table-container table {
+    border: 2px solid #dfe1e2;
+    /* min-width: 70%; */
+}
+._table {
+    border: 2px solid #dfe1e2;
+}
+._table th {
+    font-weight: bold;
+    border: 1px solid #dfe1e2;
+    padding: 0.5em;
+    background-color: #f0f0f0;
+}
+._table td{
+    border: 1px solid #dfe1e2;
+    padding: 10px 5px;
+}
+.table-container th {
+    font-weight: bold;
+    border: 1px solid #dfe1e2;
+    padding: 0.5em;
+    background-color: #f0f0f0;
+}
+.table-container td{
+    border: 1px solid #dfe1e2;
+    padding: 10px 5px;
+}
+</style>
+
+
+    
+        
+<article id="post-01.Agent原理/05_经验总结.md/001.AICoding使用看Agent核心组件" class="article article-type-post">
+    
+        <meta name="referrer" content="no-referrer">
+    
+    <!-- 支持csv数据的表格化显示 -->
+    
+    
+    <div class="article-inner post-body">
+        
+        
+            <header class="article-header page-indent">
+                
+                    <div class="article-meta">
+                        
+    <div class="article-category">
+    	<i class="fa fa-folder"></i>
+        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/05-%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93-md/">05_经验总结.md</a>
+    </div>
+
+                        
+    <div class="article-tag">
+        <i class="fa fa-tag"></i>
+        <a class="tag-link-link" href="/tags/Agent/" rel="tag">Agent</a>
+    </div>
+
+                        
+    <div class="article-date">
+        <i class="fa fa-calendar"></i>
+        
+        <a href="/archives/2026/01/" onclick="onclickRoute(event, '/archives/2026/01/')">
+            <time datetime="2026-01-20T03:55:57.000Z" itemprop="datePublished">2026-01-20</time>
+        </a>
+    </div>
+
+
+
+                        <meta name="keywords" content="Agent">
+                        
+                        
+                            <i class="fa fa-bar-chart"></i>
+                            <span id="busuanzi_page_pv">...</span>    
+                        
+                        
+                        <div class="article-meta-button view-mode-toggle" style="float: right;">
+                            <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
+                            <a href="/wiki/50fdba4b/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
+                        </div>
+                        <script>
+                        (function() {
+                            // 检查是否在整站模式（有container或fullpage=1参数）
+                            var container = document.getElementById('container');
+                            var urlParams = new URLSearchParams(window.location.search);
+                            var isFullPage = urlParams.get('fullpage') === '1';
+                            
+                            if (container || isFullPage || window.location.hash) {
+                                // 整站模式，显示单页按钮
+                                document.querySelector('.to-fullpage').style.display = 'none';
+                                document.querySelector('.to-singlepage').style.display = 'inline';
+                            }
+                        })();
+                        </script>
+                    </div>
+                
+                
+    <!-- 如果title是数字开头，则去掉数字 -->
+    
+    
+        
+    
+
+    
+        <h1 itemprop="name headline">
+            <a class="article-title" href="/wiki/50fdba4b/" onclick="onclickRoute(event, '/wiki/50fdba4b/')">从AICoding看Agent核心组件</a>
+        </h1>
+    
+
+            </header>
+        
+        
+        <div class="article-entry page-indent" itemprop="articleBody text">
+        
+        
+            
+                
+                <p>从AICoding的体验看Agent核心组件</p>
+            
+        
+        
+            </div> 
+            <div class="article-more-link">
+                <a href="/wiki/50fdba4b/#more" onclick="onclickRoute(event, '/wiki/50fdba4b/#more')">Read More</a>
+            </div>
+        
+        <footer class="article-footer">
+        </footer>
+    </div>
+</article>
 
 
 
@@ -505,6 +758,144 @@
 
     
         
+<article id="post-01.Agent原理/04_Agent应用方向/002.Agent构建实践1_金融" class="article article-type-post">
+    
+        <meta name="referrer" content="no-referrer">
+    
+    <!-- 支持csv数据的表格化显示 -->
+    
+    
+    <div class="article-inner post-body">
+        
+        
+            <header class="article-header page-indent">
+                
+                    <div class="article-meta">
+                        
+    <div class="article-category">
+    	<i class="fa fa-folder"></i>
+        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/04-Agent%E5%BA%94%E7%94%A8%E6%96%B9%E5%90%91/">04_Agent应用方向</a>
+    </div>
+
+                        
+    <div class="article-tag">
+        <i class="fa fa-tag"></i>
+        <a class="tag-link-link" href="/tags/Agent/" rel="tag">Agent</a>, <a class="tag-link-link" href="/tags/LLM/" rel="tag">LLM</a>
+    </div>
+
+                        
+    <div class="article-date">
+        <i class="fa fa-calendar"></i>
+        
+        <a href="/archives/2026/01/" onclick="onclickRoute(event, '/archives/2026/01/')">
+            <time datetime="2026-01-20T03:55:57.000Z" itemprop="datePublished">2026-01-20</time>
+        </a>
+    </div>
+
+
+
+                        <meta name="keywords" content="LLM,Agent">
+                        
+                        
+                            <i class="fa fa-bar-chart"></i>
+                            <span id="busuanzi_page_pv">...</span>    
+                        
+                        
+                        <div class="article-meta-button view-mode-toggle" style="float: right;">
+                            <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
+                            <a href="/wiki/ce5c55a6/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
+                        </div>
+                        <script>
+                        (function() {
+                            // 检查是否在整站模式（有container或fullpage=1参数）
+                            var container = document.getElementById('container');
+                            var urlParams = new URLSearchParams(window.location.search);
+                            var isFullPage = urlParams.get('fullpage') === '1';
+                            
+                            if (container || isFullPage || window.location.hash) {
+                                // 整站模式，显示单页按钮
+                                document.querySelector('.to-fullpage').style.display = 'none';
+                                document.querySelector('.to-singlepage').style.display = 'inline';
+                            }
+                        })();
+                        </script>
+                    </div>
+                
+                
+    <!-- 如果title是数字开头，则去掉数字 -->
+    
+    
+        
+    
+
+    
+        <h1 itemprop="name headline">
+            <a class="article-title" href="/wiki/ce5c55a6/" onclick="onclickRoute(event, '/wiki/ce5c55a6/')">Agent构建实践_金融</a>
+        </h1>
+    
+
+            </header>
+        
+        
+        <div class="article-entry page-indent" itemprop="articleBody text">
+        
+        
+            
+                
+                <p>Agent构建实践_金融</p>
+            
+        
+        
+            </div> 
+            <div class="article-more-link">
+                <a href="/wiki/ce5c55a6/#more" onclick="onclickRoute(event, '/wiki/ce5c55a6/#more')">Read More</a>
+            </div>
+        
+        <footer class="article-footer">
+        </footer>
+    </div>
+</article>
+
+
+
+
+
+
+
+<!-- 添加表格样式 -->
+<style type="text/css">
+.table-container table {
+    border: 2px solid #dfe1e2;
+    /* min-width: 70%; */
+}
+._table {
+    border: 2px solid #dfe1e2;
+}
+._table th {
+    font-weight: bold;
+    border: 1px solid #dfe1e2;
+    padding: 0.5em;
+    background-color: #f0f0f0;
+}
+._table td{
+    border: 1px solid #dfe1e2;
+    padding: 10px 5px;
+}
+.table-container th {
+    font-weight: bold;
+    border: 1px solid #dfe1e2;
+    padding: 0.5em;
+    background-color: #f0f0f0;
+}
+.table-container td{
+    border: 1px solid #dfe1e2;
+    padding: 10px 5px;
+}
+</style>
+
+
+    
+        
 <article id="post-01.Agent原理/04_Agent应用方向/002.Agent在安全领域中的应用实践" class="article article-type-post">
     
         <meta name="referrer" content="no-referrer">
@@ -644,420 +1035,7 @@
 
     
         
-<article id="post-01.Agent原理/05_经验总结.md/001.AICoding使用看Agent核心组件" class="article article-type-post">
-    
-        <meta name="referrer" content="no-referrer">
-    
-    <!-- 支持csv数据的表格化显示 -->
-    
-    
-    <div class="article-inner post-body">
-        
-        
-            <header class="article-header page-indent">
-                
-                    <div class="article-meta">
-                        
-    <div class="article-category">
-    	<i class="fa fa-folder"></i>
-        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/05-%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93-md/">05_经验总结.md</a>
-    </div>
-
-                        
-    <div class="article-tag">
-        <i class="fa fa-tag"></i>
-        <a class="tag-link-link" href="/tags/Agent/" rel="tag">Agent</a>
-    </div>
-
-                        
-    <div class="article-date">
-        <i class="fa fa-calendar"></i>
-        
-        <a href="/archives/2026/01/" onclick="onclickRoute(event, '/archives/2026/01/')">
-            <time datetime="2026-01-20T03:55:57.000Z" itemprop="datePublished">2026-01-20</time>
-        </a>
-    </div>
-
-
-
-                        <meta name="keywords" content="Agent">
-                        
-                        
-                            <i class="fa fa-bar-chart"></i>
-                            <span id="busuanzi_page_pv">...</span>    
-                        
-                        
-                        <div class="article-meta-button view-mode-toggle" style="float: right;">
-                            <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
-                            <a href="/wiki/50fdba4b/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
-                        </div>
-                        <script>
-                        (function() {
-                            // 检查是否在整站模式（有container或fullpage=1参数）
-                            var container = document.getElementById('container');
-                            var urlParams = new URLSearchParams(window.location.search);
-                            var isFullPage = urlParams.get('fullpage') === '1';
-                            
-                            if (container || isFullPage || window.location.hash) {
-                                // 整站模式，显示单页按钮
-                                document.querySelector('.to-fullpage').style.display = 'none';
-                                document.querySelector('.to-singlepage').style.display = 'inline';
-                            }
-                        })();
-                        </script>
-                    </div>
-                
-                
-    <!-- 如果title是数字开头，则去掉数字 -->
-    
-    
-        
-    
-
-    
-        <h1 itemprop="name headline">
-            <a class="article-title" href="/wiki/50fdba4b/" onclick="onclickRoute(event, '/wiki/50fdba4b/')">从AICoding看Agent核心组件</a>
-        </h1>
-    
-
-            </header>
-        
-        
-        <div class="article-entry page-indent" itemprop="articleBody text">
-        
-        
-            
-                
-                <p>从AICoding的体验看Agent核心组件</p>
-            
-        
-        
-            </div> 
-            <div class="article-more-link">
-                <a href="/wiki/50fdba4b/#more" onclick="onclickRoute(event, '/wiki/50fdba4b/#more')">Read More</a>
-            </div>
-        
-        <footer class="article-footer">
-        </footer>
-    </div>
-</article>
-
-
-
-
-
-
-
-<!-- 添加表格样式 -->
-<style type="text/css">
-.table-container table {
-    border: 2px solid #dfe1e2;
-    /* min-width: 70%; */
-}
-._table {
-    border: 2px solid #dfe1e2;
-}
-._table th {
-    font-weight: bold;
-    border: 1px solid #dfe1e2;
-    padding: 0.5em;
-    background-color: #f0f0f0;
-}
-._table td{
-    border: 1px solid #dfe1e2;
-    padding: 10px 5px;
-}
-.table-container th {
-    font-weight: bold;
-    border: 1px solid #dfe1e2;
-    padding: 0.5em;
-    background-color: #f0f0f0;
-}
-.table-container td{
-    border: 1px solid #dfe1e2;
-    padding: 10px 5px;
-}
-</style>
-
-
-    
-        
-<article id="post-01.Agent原理/04_Agent应用方向/002.Agent构建实践1_金融" class="article article-type-post">
-    
-        <meta name="referrer" content="no-referrer">
-    
-    <!-- 支持csv数据的表格化显示 -->
-    
-    
-    <div class="article-inner post-body">
-        
-        
-            <header class="article-header page-indent">
-                
-                    <div class="article-meta">
-                        
-    <div class="article-category">
-    	<i class="fa fa-folder"></i>
-        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/04-Agent%E5%BA%94%E7%94%A8%E6%96%B9%E5%90%91/">04_Agent应用方向</a>
-    </div>
-
-                        
-    <div class="article-tag">
-        <i class="fa fa-tag"></i>
-        <a class="tag-link-link" href="/tags/Agent/" rel="tag">Agent</a>, <a class="tag-link-link" href="/tags/LLM/" rel="tag">LLM</a>
-    </div>
-
-                        
-    <div class="article-date">
-        <i class="fa fa-calendar"></i>
-        
-        <a href="/archives/2026/01/" onclick="onclickRoute(event, '/archives/2026/01/')">
-            <time datetime="2026-01-20T03:55:57.000Z" itemprop="datePublished">2026-01-20</time>
-        </a>
-    </div>
-
-
-
-                        <meta name="keywords" content="LLM,Agent">
-                        
-                        
-                            <i class="fa fa-bar-chart"></i>
-                            <span id="busuanzi_page_pv">...</span>    
-                        
-                        
-                        <div class="article-meta-button view-mode-toggle" style="float: right;">
-                            <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
-                            <a href="/wiki/ce5c55a6/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
-                        </div>
-                        <script>
-                        (function() {
-                            // 检查是否在整站模式（有container或fullpage=1参数）
-                            var container = document.getElementById('container');
-                            var urlParams = new URLSearchParams(window.location.search);
-                            var isFullPage = urlParams.get('fullpage') === '1';
-                            
-                            if (container || isFullPage || window.location.hash) {
-                                // 整站模式，显示单页按钮
-                                document.querySelector('.to-fullpage').style.display = 'none';
-                                document.querySelector('.to-singlepage').style.display = 'inline';
-                            }
-                        })();
-                        </script>
-                    </div>
-                
-                
-    <!-- 如果title是数字开头，则去掉数字 -->
-    
-    
-        
-    
-
-    
-        <h1 itemprop="name headline">
-            <a class="article-title" href="/wiki/ce5c55a6/" onclick="onclickRoute(event, '/wiki/ce5c55a6/')">Agent构建实践_金融</a>
-        </h1>
-    
-
-            </header>
-        
-        
-        <div class="article-entry page-indent" itemprop="articleBody text">
-        
-        
-            
-                
-                <p>Agent构建实践_金融</p>
-            
-        
-        
-            </div> 
-            <div class="article-more-link">
-                <a href="/wiki/ce5c55a6/#more" onclick="onclickRoute(event, '/wiki/ce5c55a6/#more')">Read More</a>
-            </div>
-        
-        <footer class="article-footer">
-        </footer>
-    </div>
-</article>
-
-
-
-
-
-
-
-<!-- 添加表格样式 -->
-<style type="text/css">
-.table-container table {
-    border: 2px solid #dfe1e2;
-    /* min-width: 70%; */
-}
-._table {
-    border: 2px solid #dfe1e2;
-}
-._table th {
-    font-weight: bold;
-    border: 1px solid #dfe1e2;
-    padding: 0.5em;
-    background-color: #f0f0f0;
-}
-._table td{
-    border: 1px solid #dfe1e2;
-    padding: 10px 5px;
-}
-.table-container th {
-    font-weight: bold;
-    border: 1px solid #dfe1e2;
-    padding: 0.5em;
-    background-color: #f0f0f0;
-}
-.table-container td{
-    border: 1px solid #dfe1e2;
-    padding: 10px 5px;
-}
-</style>
-
-
-    
-        
-<article id="post-01.Agent原理/02.Agent上下文构建/001.Agent上下文构建" class="article article-type-post">
-    
-    <!-- 支持csv数据的表格化显示 -->
-    
-    
-    <div class="article-inner post-body">
-        
-        
-            <header class="article-header page-indent">
-                
-                    <div class="article-meta">
-                        
-    <div class="article-category">
-    	<i class="fa fa-folder"></i>
-        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/02-Agent%E4%B8%8A%E4%B8%8B%E6%96%87%E6%9E%84%E5%BB%BA/">02.Agent上下文构建</a>
-    </div>
-
-                        
-    <div class="article-tag">
-        <i class="fa fa-tag"></i>
-        <a class="tag-link-link" href="/tags/Agent/" rel="tag">Agent</a>, <a class="tag-link-link" href="/tags/LLM/" rel="tag">LLM</a>
-    </div>
-
-                        
-    <div class="article-date">
-        <i class="fa fa-calendar"></i>
-        
-        <a href="/archives/2026/01/" onclick="onclickRoute(event, '/archives/2026/01/')">
-            <time datetime="2026-01-20T03:55:57.000Z" itemprop="datePublished">2026-01-20</time>
-        </a>
-    </div>
-
-
-
-                        <meta name="keywords" content="LLM,Agent">
-                        
-                        
-                            <i class="fa fa-bar-chart"></i>
-                            <span id="busuanzi_page_pv">...</span>    
-                        
-                        
-                        <div class="article-meta-button view-mode-toggle" style="float: right;">
-                            <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
-                            <a href="/wiki/8418cad2/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
-                        </div>
-                        <script>
-                        (function() {
-                            // 检查是否在整站模式（有container或fullpage=1参数）
-                            var container = document.getElementById('container');
-                            var urlParams = new URLSearchParams(window.location.search);
-                            var isFullPage = urlParams.get('fullpage') === '1';
-                            
-                            if (container || isFullPage || window.location.hash) {
-                                // 整站模式，显示单页按钮
-                                document.querySelector('.to-fullpage').style.display = 'none';
-                                document.querySelector('.to-singlepage').style.display = 'inline';
-                            }
-                        })();
-                        </script>
-                    </div>
-                
-                
-    <!-- 如果title是数字开头，则去掉数字 -->
-    
-    
-        
-    
-
-    
-        <h1 itemprop="name headline">
-            <a class="article-title" href="/wiki/8418cad2/" onclick="onclickRoute(event, '/wiki/8418cad2/')">Agent上下文构建</a>
-        </h1>
-    
-
-            </header>
-        
-        
-        <div class="article-entry page-indent" itemprop="articleBody text">
-        
-        
-            
-                
-                
-                    
-                    
-                
-            
-        
-        
-            
-            </div>
-        
-        <footer class="article-footer">
-        </footer>
-    </div>
-</article>
-
-
-
-
-
-
-
-<!-- 添加表格样式 -->
-<style type="text/css">
-.table-container table {
-    border: 2px solid #dfe1e2;
-    /* min-width: 70%; */
-}
-._table {
-    border: 2px solid #dfe1e2;
-}
-._table th {
-    font-weight: bold;
-    border: 1px solid #dfe1e2;
-    padding: 0.5em;
-    background-color: #f0f0f0;
-}
-._table td{
-    border: 1px solid #dfe1e2;
-    padding: 10px 5px;
-}
-.table-container th {
-    font-weight: bold;
-    border: 1px solid #dfe1e2;
-    padding: 0.5em;
-    background-color: #f0f0f0;
-}
-.table-container td{
-    border: 1px solid #dfe1e2;
-    padding: 10px 5px;
-}
-</style>
-
-
-    
-        
-<article id="post-01.Agent原理/03_Agent架构/003.Agent构建方法详解" class="article article-type-post">
+<article id="post-01.Agent原理/03_Agent架构/002.Agent的架构详解" class="article article-type-post">
     
         <meta name="referrer" content="no-referrer">
     
@@ -1102,7 +1080,7 @@
                         
                         <div class="article-meta-button view-mode-toggle" style="float: right;">
                             <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
-                            <a href="/wiki/46b71ca3/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
+                            <a href="/wiki/4b22bb79/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
                         </div>
                         <script>
                         (function() {
@@ -1129,7 +1107,7 @@
 
     
         <h1 itemprop="name headline">
-            <a class="article-title" href="/wiki/46b71ca3/" onclick="onclickRoute(event, '/wiki/46b71ca3/')"> Agent构建方法详解</a>
+            <a class="article-title" href="/wiki/4b22bb79/" onclick="onclickRoute(event, '/wiki/4b22bb79/')"> Agent架构详解</a>
         </h1>
     
 
@@ -1141,13 +1119,26 @@
         
             
                 
-                <p>Agent的构建方式是什么样的？构建框架、有哪些组件、常见的架构</p>
+                
+                    
+                    
+                
+                    
+                    
+                
+                    
+                    
+                
+                    
+                    
+                
             
         
         
-            </div> 
-            <div class="article-more-link">
-                <a href="/wiki/46b71ca3/#more" onclick="onclickRoute(event, '/wiki/46b71ca3/#more')">Read More</a>
+            <p>当前大家都在做的事是Agent的构建，Agent的构建有多种方式，包括工作流形式、基于Agent基组件、…</p>
+<p>Agent的核心在于如何结合业务场景来设计不同的Agent架构，以构建特定的Agent。 例如编码Agent、写作Agent、智能客服Agent、报告研究Agent。</p>
+<p>在这个过程中 可能用到 MCP、Tools、Memory 等组件和工具， 以实现更加的智能化、拟人化。</p>
+
             </div>
         
         <footer class="article-footer">
@@ -1195,7 +1186,9 @@
 
     
         
-<article id="post-02.Agent应用/01.软件工程/1AI研发体系介绍/02.AI时代研发体系的核心问题和解法" class="article article-type-post">
+<article id="post-01.Agent原理/03_Agent架构/004.Agent的应用价值探索" class="article article-type-post">
+    
+        <meta name="referrer" content="no-referrer">
     
     <!-- 支持csv数据的表格化显示 -->
     
@@ -1209,7 +1202,7 @@
                         
     <div class="article-category">
     	<i class="fa fa-folder"></i>
-        <a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/">02.Agent应用</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/">01.软件工程</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/1AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E4%BB%8B%E7%BB%8D/">1AI研发体系介绍</a>
+        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/03-Agent%E6%9E%B6%E6%9E%84/">03_Agent架构</a>
     </div>
 
                         
@@ -1238,7 +1231,7 @@
                         
                         <div class="article-meta-button view-mode-toggle" style="float: right;">
                             <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
-                            <a href="/wiki/165f7539/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
+                            <a href="/wiki/ab3e4120/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
                         </div>
                         <script>
                         (function() {
@@ -1265,7 +1258,7 @@
 
     
         <h1 itemprop="name headline">
-            <a class="article-title" href="/wiki/165f7539/" onclick="onclickRoute(event, '/wiki/165f7539/')">研发体系核心问题和解法</a>
+            <a class="article-title" href="/wiki/ab3e4120/" onclick="onclickRoute(event, '/wiki/ab3e4120/')"> Agent应用价值探索</a>
         </h1>
     
 
@@ -1277,13 +1270,13 @@
         
             
                 
-                <p>AICoding时代研发体系升级演进的核心问题和解法</p>
+                <p>Agent的实际应用价值有哪些呢？</p>
             
         
         
             </div> 
             <div class="article-more-link">
-                <a href="/wiki/165f7539/#more" onclick="onclickRoute(event, '/wiki/165f7539/#more')">Read More</a>
+                <a href="/wiki/ab3e4120/#more" onclick="onclickRoute(event, '/wiki/ab3e4120/#more')">Read More</a>
             </div>
         
         <footer class="article-footer">
@@ -1331,7 +1324,7 @@
 
     
         
-<article id="post-02.Agent应用/01.软件工程/1AI研发体系介绍/01.AI对研发体系的重塑" class="article article-type-post">
+<article id="post-01.Agent原理/06.多Agent架构/001.多Agent介绍" class="article article-type-post">
     
     <!-- 支持csv数据的表格化显示 -->
     
@@ -1345,7 +1338,7 @@
                         
     <div class="article-category">
     	<i class="fa fa-folder"></i>
-        <a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/">02.Agent应用</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/">01.软件工程</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/02-Agent%E5%BA%94%E7%94%A8/01-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/1AI%E7%A0%94%E5%8F%91%E4%BD%93%E7%B3%BB%E4%BB%8B%E7%BB%8D/">1AI研发体系介绍</a>
+        <a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/">01.Agent原理</a><i class="fa fa-angle-right"></i><a class="article-category-link" href="/categories/01-Agent%E5%8E%9F%E7%90%86/06-%E5%A4%9AAgent%E6%9E%B6%E6%9E%84/">06.多Agent架构</a>
     </div>
 
                         
@@ -1374,7 +1367,7 @@
                         
                         <div class="article-meta-button view-mode-toggle" style="float: right;">
                             <a href="?fullpage=1" class="to-fullpage"><i class="fa fa-th-large"></i> 整站</a>
-                            <a href="/wiki/e6d9868e/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
+                            <a href="/wiki/8b35d74/" target="_blank" class="to-singlepage" style="display: none; color: #b8bcc0;"><i class="fa fa-file-o"></i> 单页</a>
                         </div>
                         <script>
                         (function() {
@@ -1401,7 +1394,7 @@
 
     
         <h1 itemprop="name headline">
-            <a class="article-title" href="/wiki/e6d9868e/" onclick="onclickRoute(event, '/wiki/e6d9868e/')">AI时代研发体系的演进</a>
+            <a class="article-title" href="/wiki/8b35d74/" onclick="onclickRoute(event, '/wiki/8b35d74/')">多Agent介绍</a>
         </h1>
     
 
@@ -1413,13 +1406,13 @@
         
             
                 
-                <p>AICoding对研发体系的重塑</p>
+                <p>系统的介绍AI Agent构建的方法</p>
             
         
         
             </div> 
             <div class="article-more-link">
-                <a href="/wiki/e6d9868e/#more" onclick="onclickRoute(event, '/wiki/e6d9868e/#more')">Read More</a>
+                <a href="/wiki/8b35d74/#more" onclick="onclickRoute(event, '/wiki/8b35d74/#more')">Read More</a>
             </div>
         
         <footer class="article-footer">
